@@ -189,3 +189,9 @@ details p { color: var(--muted); padding-right: var(--space-8); }
 .btn-ghost-dark{background:transparent;color:var(--navy-900);border:2px solid var(--navy-900)}
 .btn-ghost-dark:hover{background:var(--navy-900);color:#fff}
 @media (max-width:640px){.flyer-row{grid-template-columns:1fr}.flyer-thumb{max-width:260px}}
+
+.social { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; padding: 0; }
+.social li[hidden] { display: none; }
+.social a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid currentColor; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+.social a:hover, .social a:focus-visible { opacity: 0.85; }
+.social:not(:has(li:not([hidden]))) { display: none; }
