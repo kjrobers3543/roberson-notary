@@ -181,3 +181,11 @@ details p { color: var(--muted); padding-right: var(--space-8); }
 .notice{background:var(--gold-soft);color:var(--ink);font-size:var(--text-sm);padding:var(--space-2) 0;text-align:center;border-bottom:1px solid var(--gold)}
 .notice a{color:var(--red-dark);font-weight:700;margin-left:.35rem}
 .notice[hidden]{display:none}
+
+.flyer-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:var(--space-8);align-items:center;margin-top:var(--space-12);padding-top:var(--space-8);border-top:1px solid var(--line)}
+.flyer-thumb img{width:100%;height:auto;border-radius:6px;box-shadow:0 8px 24px rgba(20,33,58,.18);display:block}
+.flyer-row h3{margin:0 0 var(--space-2)}
+.flyer-row .btn{margin:var(--space-3) var(--space-2) 0 0}
+.btn-ghost-dark{background:transparent;color:var(--navy-900);border:2px solid var(--navy-900)}
+.btn-ghost-dark:hover{background:var(--navy-900);color:#fff}
+@media (max-width:640px){.flyer-row{grid-template-columns:1fr}.flyer-thumb{max-width:260px}}
