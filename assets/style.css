@@ -195,3 +195,4 @@ details p { color: var(--muted); padding-right: var(--space-8); }
 .social a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid currentColor; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
 .social a:hover, .social a:focus-visible { opacity: 0.85; }
 .social:not(:has(li:not([hidden]))) { display: none; }
+.contact + .social a, .site-footer .social a { color: var(--gold-soft); }
