@@ -177,3 +177,7 @@ details p { color: var(--muted); padding-right: var(--space-8); }
 .foot-disc { border-left: 3px solid var(--gold); padding-left: var(--space-4); color: #dfe3ed; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+.notice{background:var(--gold-soft);color:var(--ink);font-size:var(--text-sm);padding:var(--space-2) 0;text-align:center;border-bottom:1px solid var(--gold)}
+.notice a{color:var(--red-dark);font-weight:700;margin-left:.35rem}
+.notice[hidden]{display:none}
